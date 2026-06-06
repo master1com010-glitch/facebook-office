@@ -1,0 +1,1582 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>مكتب فيسبوك للخدمات الإلكترونية</title>
+  <meta name="description" content="مكتب فيسبوك للخدمات الإلكترونية - خدماتك في مكان واحد: إسكان، أراضي، تقنين، تموين، تعليم، عدادات، طباعة، CV وخدمات إلكترونية في مدينة السادات." />
+  <meta property="og:title" content="مكتب فيسبوك للخدمات الإلكترونية" />
+  <meta property="og:description" content="خدماتك في مكان واحد: إسكان، أراضي، تقنين، تموين، تعليم، عدادات، طباعة، CV وخدمات إلكترونية." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="assets/facebook-office-logo.jpg" />
+  <meta property="og:locale" content="ar_AR" />
+  <link rel="icon" href="assets/facebook-office-logo.jpg" type="image/jpeg" />
+  <link rel="apple-touch-icon" href="assets/facebook-office-logo.jpg" />
+
+  <style>
+    :root{
+      --dark:#202932;
+      --bg:#06111b;
+      --blue:#0878b8;
+      --blue2:#00a7d8;
+      --cyan:#12f0dc;
+      --gold:#d8b15f;
+      --green:#10c96b;
+      --soft:#f4f8fb;
+      --text:#17212b;
+      --muted:#6b7b89;
+      --shadow:0 24px 60px rgba(0,0,0,.22);
+    }
+
+    *{box-sizing:border-box;margin:0;padding:0}
+    html{scroll-behavior:smooth}
+    body{
+      font-family:Tahoma,Arial,sans-serif;
+      direction:rtl;
+      background:var(--soft);
+      color:var(--text);
+      line-height:1.8;
+      overflow-x:hidden;
+    }
+    body.en{direction:ltr}
+    a{text-decoration:none;color:inherit}
+    button,input,select,textarea{font-family:inherit}
+    .container{width:min(1180px,calc(100% - 30px));margin:auto}
+
+    .topbar{
+      background:var(--dark);
+      color:#fff;
+      font-size:13px;
+      border-bottom:1px solid rgba(255,255,255,.08);
+    }
+    .topbar .container{
+      min-height:36px;
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap:15px;
+    }
+    .topbar .tag{
+      background:#0b78af;
+      padding:3px 10px;
+      border-right:3px solid var(--cyan);
+    }
+    body.en .topbar .tag{border-right:0;border-left:3px solid var(--cyan)}
+
+    .header{
+      position:sticky;
+      top:0;
+      z-index:80;
+      background:rgba(255,255,255,.9);
+      backdrop-filter:blur(18px);
+      box-shadow:0 6px 22px rgba(0,0,0,.08);
+    }
+    .header .container{
+      min-height:92px;
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap:18px;
+    }
+    .brand{
+      display:flex;
+      align-items:center;
+      gap:13px;
+      min-width:max-content;
+    }
+    .logo-img{
+      width:74px;
+      height:74px;
+      border-radius:18px;
+      object-fit:cover;
+      background:#fff;
+      border:2px solid rgba(216,177,95,.75);
+      box-shadow:0 12px 28px rgba(0,0,0,.18);
+      animation:logoFloat 3.8s ease-in-out infinite;
+    }
+    @keyframes logoFloat{
+      0%,100%{transform:translateY(0) rotate(0deg)}
+      50%{transform:translateY(-5px) rotate(.8deg)}
+    }
+    .brand h1{font-size:23px;line-height:1.2;color:#18232d}
+    .brand small{display:block;color:var(--blue);font-weight:800;margin-top:3px}
+
+    .nav{display:flex;align-items:center;gap:4px}
+    .nav a{
+      padding:30px 9px 22px;
+      border-bottom:3px solid transparent;
+      font-size:15px;
+      font-weight:700;
+      white-space:nowrap;
+      transition:.25s;
+    }
+    .nav a:hover,.nav a.active{color:var(--blue);border-color:var(--blue)}
+
+    .header-actions{display:flex;align-items:center;gap:8px}
+    .btn{
+      border:0;
+      cursor:pointer;
+      display:inline-flex;
+      align-items:center;
+      justify-content:center;
+      gap:8px;
+      border-radius:14px;
+      padding:12px 17px;
+      font-weight:900;
+      transition:.25s;
+      white-space:nowrap;
+      font-size:15px;
+    }
+    .btn-primary{
+      color:#fff;
+      background:linear-gradient(135deg,var(--blue),var(--blue2));
+      box-shadow:0 12px 28px rgba(0,130,190,.28);
+    }
+    .btn-primary:hover{transform:translateY(-3px);filter:saturate(1.15)}
+    .btn-ghost{
+      color:#fff;
+      background:rgba(255,255,255,.08);
+      border:1px solid rgba(255,255,255,.32);
+      backdrop-filter:blur(10px);
+    }
+    .btn-ghost:hover{background:#fff;color:var(--blue)}
+    .lang-btn{
+      color:#17212b;
+      background:#fff;
+      border:1px solid #dbe8ef;
+      box-shadow:0 10px 22px rgba(0,0,0,.08);
+    }
+    .lang-btn:hover{
+      color:#fff;
+      background:var(--dark);
+      transform:translateY(-3px);
+    }
+    .menu{
+      display:none;
+      width:46px;
+      height:44px;
+      background:var(--blue);
+      color:#fff;
+      border-radius:12px;
+      border:0;
+      font-size:25px;
+      cursor:pointer;
+    }
+
+    .hero{
+      min-height:710px;
+      color:#fff;
+      position:relative;
+      display:flex;
+      align-items:center;
+      overflow:hidden;
+      background:
+        radial-gradient(circle at 50% 42%,rgba(18,240,220,.24),transparent 28%),
+        radial-gradient(circle at 22% 74%,rgba(0,167,216,.20),transparent 28%),
+        linear-gradient(135deg,#040b12 0%,#09243a 47%,#041019 100%);
+    }
+    .hero:before{
+      content:"";
+      position:absolute;
+      inset:-80px;
+      background-image:
+        linear-gradient(rgba(255,255,255,.07) 1px,transparent 1px),
+        linear-gradient(90deg,rgba(255,255,255,.07) 1px,transparent 1px);
+      background-size:52px 52px;
+      opacity:.32;
+      transform:perspective(700px) rotateX(58deg) translateY(-150px) scale(1.35);
+      transform-origin:top;
+      animation:gridMove 11s linear infinite;
+    }
+    @keyframes gridMove{from{background-position:0 0}to{background-position:104px 104px}}
+    .orb{
+      position:absolute;
+      width:540px;
+      height:540px;
+      border-radius:50%;
+      left:50%;
+      top:47%;
+      transform:translate(-50%,-50%);
+      background:
+        radial-gradient(circle at 50% 50%,rgba(255,255,255,.20),transparent 16%),
+        radial-gradient(circle at 38% 60%,rgba(18,240,220,.26),transparent 28%),
+        radial-gradient(circle,rgba(0,132,190,.5),rgba(0,132,190,.08) 58%,transparent 72%);
+      border:1px solid rgba(255,255,255,.22);
+      box-shadow:0 0 90px rgba(18,240,220,.18);
+      animation:orb 5s ease-in-out infinite alternate;
+      opacity:.88;
+    }
+    @keyframes orb{
+      from{filter:blur(.2px);transform:translate(-50%,-50%) scale(.98)}
+      to{filter:blur(1px);transform:translate(-50%,-50%) scale(1.04)}
+    }
+    .hero-logo-watermark{
+      position:absolute;
+      width:420px;
+      height:420px;
+      left:50%;
+      top:47%;
+      transform:translate(-50%,-50%);
+      opacity:.075;
+      border-radius:50%;
+      object-fit:cover;
+      filter:blur(1px);
+      z-index:1;
+      animation:slowSpin 22s linear infinite;
+    }
+    @keyframes slowSpin{
+      from{transform:translate(-50%,-50%) rotate(0deg)}
+      to{transform:translate(-50%,-50%) rotate(360deg)}
+    }
+    .light-line{
+      position:absolute;
+      right:8%;
+      left:8%;
+      top:50%;
+      height:1px;
+      background:linear-gradient(90deg,transparent,rgba(255,255,255,.45),transparent);
+      opacity:.65;
+    }
+    .hero .container{
+      position:relative;
+      z-index:2;
+      text-align:center;
+      padding:80px 0;
+    }
+    .future-pill{
+      display:inline-flex;
+      align-items:center;
+      gap:8px;
+      padding:8px 14px;
+      border-radius:999px;
+      color:#dffcff;
+      border:1px solid rgba(255,255,255,.25);
+      background:rgba(255,255,255,.08);
+      backdrop-filter:blur(10px);
+      margin-bottom:18px;
+      font-weight:900;
+      font-size:14px;
+      animation:fadeUp .8s ease both;
+    }
+    .hero h2{
+      font-size:clamp(42px,7vw,84px);
+      line-height:1.15;
+      font-weight:300;
+      margin-bottom:14px;
+      text-shadow:0 12px 35px rgba(0,0,0,.35);
+      animation:fadeUp .9s .1s ease both;
+    }
+    .hero h2 strong{font-weight:900}
+    .hero p{
+      width:min(840px,100%);
+      margin:0 auto 24px;
+      font-size:clamp(16px,2vw,22px);
+      color:#e9f9ff;
+      animation:fadeUp .9s .2s ease both;
+    }
+    @keyframes fadeUp{
+      from{opacity:0;transform:translateY(25px)}
+      to{opacity:1;transform:translateY(0)}
+    }
+    .quick-services{
+      display:flex;
+      flex-wrap:wrap;
+      justify-content:center;
+      gap:10px;
+      width:min(900px,100%);
+      margin:24px auto 30px;
+      animation:fadeUp .9s .3s ease both;
+    }
+    .quick-services span{
+      padding:7px 12px;
+      border-radius:999px;
+      background:rgba(255,255,255,.09);
+      border:1px solid rgba(255,255,255,.18);
+      color:#edfaff;
+      font-size:14px;
+      animation:chipPulse 2.8s ease-in-out infinite;
+    }
+    .quick-services span:nth-child(2){animation-delay:.2s}
+    .quick-services span:nth-child(3){animation-delay:.4s}
+    .quick-services span:nth-child(4){animation-delay:.6s}
+    .quick-services span:nth-child(5){animation-delay:.8s}
+    .quick-services span:nth-child(6){animation-delay:1.0s}
+    @keyframes chipPulse{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}
+    @media(prefers-reduced-motion:reduce){
+      *,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+    }
+    .hero-actions{
+      display:flex;
+      flex-wrap:wrap;
+      justify-content:center;
+      gap:12px;
+      animation:fadeUp .9s .4s ease both;
+    }
+
+    .section{padding:76px 0}
+    .dark{
+      color:#fff;
+      background:
+        radial-gradient(circle at 12% 15%,rgba(18,240,220,.12),transparent 24%),
+        radial-gradient(circle at 88% 70%,rgba(0,167,216,.12),transparent 26%),
+        var(--dark);
+    }
+    .title{text-align:center;margin-bottom:36px}
+    .title .mark{
+      width:60px;
+      height:60px;
+      display:grid;
+      place-items:center;
+      margin:0 auto 14px;
+      border-radius:18px;
+      color:#fff;
+      background:linear-gradient(135deg,var(--green),var(--cyan));
+      box-shadow:0 16px 35px rgba(18,240,220,.18);
+      font-size:28px;
+      animation:floatIcon 3s ease-in-out infinite;
+    }
+    @keyframes floatIcon{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
+    .title h2{font-size:clamp(30px,4vw,44px);font-weight:500}
+    .title p{color:#70808c;width:min(720px,100%);margin:8px auto 0}
+    .dark .title p{color:#c4d2df}
+
+    .service-tools{
+      width:min(760px,100%);
+      margin:-8px auto 28px;
+      display:flex;
+      gap:10px;
+      background:#fff;
+      border-radius:18px;
+      padding:8px;
+      box-shadow:0 16px 35px rgba(0,0,0,.16);
+    }
+    .service-tools input{
+      flex:1;
+      border:0;
+      outline:0;
+      padding:13px 14px;
+      font-size:15px;
+      border-radius:14px;
+      background:#f4f8fb;
+    }
+    .service-tools button{
+      border:0;
+      background:var(--blue);
+      color:#fff;
+      border-radius:14px;
+      padding:0 20px;
+      font-weight:900;
+      cursor:pointer;
+    }
+
+    .services-grid{
+      display:grid;
+      grid-template-columns:repeat(4,1fr);
+      gap:18px;
+    }
+    .service-card{
+      min-height:210px;
+      background:#fff;
+      color:#17212b;
+      border:1px solid rgba(0,167,216,.12);
+      border-radius:24px;
+      padding:24px 18px;
+      box-shadow:0 15px 35px rgba(0,0,0,.12);
+      transition:.28s;
+      cursor:pointer;
+      position:relative;
+      overflow:hidden;
+      text-align:right;
+    }
+    body.en .service-card{text-align:left}
+    .service-card:before{
+      content:"";
+      position:absolute;
+      width:130px;
+      height:130px;
+      border-radius:50%;
+      background:rgba(0,167,216,.12);
+      top:-55px;
+      left:-40px;
+      transition:.28s;
+    }
+    .service-card:hover{
+      background:linear-gradient(135deg,var(--blue),var(--blue2));
+      color:#fff;
+      transform:translateY(-10px) scale(1.015);
+      box-shadow:0 25px 50px rgba(0,167,216,.25);
+      border-color:rgba(255,255,255,.25);
+    }
+    .service-card:hover:before{
+      background:rgba(255,255,255,.18);
+      transform:scale(1.6);
+    }
+    .service-card:hover p,.service-card:hover .open-more{color:#fff}
+    .service-card .ico{
+      width:58px;
+      height:58px;
+      display:grid;
+      place-items:center;
+      border-radius:18px;
+      margin-bottom:16px;
+      background:linear-gradient(135deg,rgba(8,120,184,.12),rgba(18,240,220,.16));
+      color:var(--blue);
+      font-size:28px;
+      transition:.28s;
+      position:relative;
+      z-index:1;
+    }
+    .service-card:hover .ico{
+      background:rgba(255,255,255,.18);
+      color:#fff;
+      transform:rotate(-7deg) scale(1.08);
+    }
+    .service-card h3{font-size:22px;margin-bottom:7px;position:relative;z-index:1}
+    .service-card p{color:#657584;font-size:14px;margin-bottom:14px;position:relative;z-index:1}
+    .open-more{color:var(--blue);font-weight:900;font-size:14px;position:relative;z-index:1}
+
+    .feature-panel{
+      border-radius:30px;
+      padding:34px;
+      color:#fff;
+      background:
+        linear-gradient(135deg,rgba(8,120,184,.92),rgba(18,240,220,.68)),
+        #09243a;
+      box-shadow:var(--shadow);
+      display:grid;
+      grid-template-columns:1fr 1fr;
+      gap:26px;
+      align-items:center;
+      overflow:hidden;
+      position:relative;
+    }
+    .feature-panel:before{
+      content:"";
+      position:absolute;
+      width:360px;
+      height:360px;
+      border-radius:50%;
+      left:-120px;
+      top:-140px;
+      background:rgba(255,255,255,.13);
+      animation:panelBubble 5s ease-in-out infinite alternate;
+    }
+    @keyframes panelBubble{to{transform:scale(1.12) translate(18px,12px)}}
+    .feature-panel h2{font-size:clamp(28px,4vw,46px);line-height:1.35;margin-bottom:10px}
+    .feature-panel p{color:#ecffff;margin-bottom:18px}
+    .mini-list{display:grid;gap:10px;position:relative;z-index:1;list-style:none}
+    .mini-list li{
+      background:rgba(255,255,255,.12);
+      border:1px solid rgba(255,255,255,.18);
+      border-radius:16px;
+      padding:12px 14px;
+      transition:.25s;
+    }
+    .mini-list li:hover{transform:translateX(-5px);background:rgba(255,255,255,.18)}
+    body.en .mini-list li:hover{transform:translateX(5px)}
+
+    .branches-grid{
+      display:grid;
+      grid-template-columns:repeat(5,1fr);
+      gap:16px;
+    }
+    .branch-card{
+      background:#fff;
+      border:1px solid rgba(0,167,216,.14);
+      border-radius:22px;
+      padding:20px 14px;
+      text-align:center;
+      box-shadow:0 14px 32px rgba(0,0,0,.13);
+      transition:.25s;
+    }
+    .branch-card:hover{
+      transform:translateY(-7px);
+      box-shadow:0 24px 44px rgba(0,167,216,.2);
+      border-color:rgba(8,120,184,.35);
+    }
+    .branch-card h3{
+      font-size:17px;
+      min-height:54px;
+      display:grid;
+      place-items:center;
+      margin-bottom:8px;
+    }
+    .branch-card .phone{
+      direction:ltr;
+      display:block;
+      font-weight:900;
+      color:var(--blue);
+      margin-bottom:8px;
+      font-size:17px;
+    }
+    .branch-address{
+      color:#607080;
+      font-size:13px;
+      line-height:1.6;
+      min-height:42px;
+      margin-bottom:12px;
+    }
+    .branch-actions{display:grid;gap:8px}
+    .branch-actions a{
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      min-height:38px;
+      border-radius:12px;
+      color:#fff;
+      font-weight:900;
+      font-size:13px;
+      transition:.2s;
+    }
+    .whats{background:#10b864}
+    .map{background:var(--blue)}
+    .soon{
+      min-height:38px;
+      border-radius:12px;
+      background:#e9eef2;
+      color:#4b5a66;
+      font-weight:900;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      font-size:13px;
+    }
+    .branch-actions a:hover{filter:brightness(.92);transform:translateY(-2px)}
+
+    .forms{
+      display:grid;
+      grid-template-columns:1fr 1fr;
+      gap:22px;
+      align-items:start;
+    }
+    .form-card{
+      background:#fff;
+      border-radius:26px;
+      padding:26px;
+      border:1px solid rgba(0,167,216,.15);
+      box-shadow:0 18px 40px rgba(0,0,0,.1);
+    }
+    body.en .form-card{text-align:left}
+    .form-card h3{font-size:26px;margin-bottom:5px}
+    .form-card p{color:#667684;font-size:14px;margin-bottom:16px}
+    .field{margin-bottom:13px}
+    .field label{display:block;font-weight:900;margin-bottom:6px;font-size:14px}
+    input,select,textarea{
+      width:100%;
+      border:1px solid #dce8ef;
+      background:#fbfdff;
+      outline:0;
+      padding:13px 14px;
+      border-radius:14px;
+      font-size:15px;
+      transition:.2s;
+    }
+    textarea{min-height:110px;resize:vertical}
+    input:focus,select:focus,textarea:focus{
+      border-color:var(--blue);
+      box-shadow:0 0 0 4px rgba(8,120,184,.10);
+    }
+    .stars{
+      display:flex;
+      gap:4px;
+      direction:ltr;
+      justify-content:flex-end;
+      margin:8px 0 13px;
+    }
+    body.en .stars{justify-content:flex-start}
+    .star{
+      border:0;
+      background:transparent;
+      color:#c4ccd3;
+      font-size:31px;
+      cursor:pointer;
+    }
+    .star.active{color:#ffc21a}
+    .msg{
+      display:none;
+      margin-top:12px;
+      background:#ecfff5;
+      color:#0a7d3d;
+      border:1px solid #bcefcf;
+      border-radius:13px;
+      padding:10px 12px;
+      font-weight:900;
+    }
+    .msg.show{display:block}
+    .reviews-list{display:grid;gap:10px;margin-top:16px}
+    .review-item{
+      background:#f6fafd;
+      border:1px solid #e2edf3;
+      border-radius:16px;
+      padding:13px;
+    }
+    .review-item strong{display:block;color:var(--blue)}
+    .review-item small{direction:ltr;color:#f2a900}
+
+    .footer{
+      background:var(--dark);
+      color:#fff;
+      padding:58px 0 20px;
+    }
+    .footer-grid{
+      display:grid;
+      grid-template-columns:1.2fr .8fr .8fr;
+      gap:26px;
+      align-items:start;
+    }
+    .footer .logo-img{margin-bottom:14px}
+    .footer h2{font-size:27px;margin-bottom:8px}
+    .footer p,.footer li{color:#cbd5de;font-size:14px}
+    .footer h3{font-size:22px;margin-bottom:12px}
+    .footer li{margin-bottom:7px;list-style:none}
+    .footer-contacts{display:grid;gap:10px}
+    .footer-contact{
+      background:rgba(255,255,255,.07);
+      border:1px solid rgba(255,255,255,.12);
+      border-radius:14px;
+      padding:10px 12px;
+    }
+    .footer-contact span{
+      display:block;
+      color:#ffffff;
+      font-weight:900;
+      font-size:14px;
+      margin-bottom:2px;
+    }
+    .footer-contact b{
+      display:block;
+      direction:ltr;
+      color:#12f0dc;
+      font-size:16px;
+      letter-spacing:.3px;
+    }
+    .footer-bottom{
+      margin-top:36px;
+      padding-top:16px;
+      border-top:1px solid rgba(255,255,255,.2);
+      text-align:center;
+      font-size:14px;
+    }
+
+    .float-whatsapp,.back-top{
+      position:fixed;
+      z-index:90;
+      border:0;
+      cursor:pointer;
+      box-shadow:0 18px 38px rgba(0,0,0,.25);
+      transition:.25s;
+    }
+    .float-whatsapp{
+      right:18px;
+      bottom:18px;
+      color:#fff;
+      background:#10b864;
+      border-radius:999px;
+      padding:13px 17px;
+      font-weight:900;
+      animation:whatsappBeat 2.2s ease-in-out infinite;
+    }
+    @keyframes whatsappBeat{0%,100%{transform:scale(1)}50%{transform:scale(1.05)}}
+    .back-top{
+      left:18px;
+      bottom:18px;
+      width:48px;
+      height:48px;
+      color:#fff;
+      background:var(--blue);
+      border-radius:50%;
+      font-size:20px;
+      opacity:0;
+      pointer-events:none;
+    }
+    .back-top.show{opacity:1;pointer-events:auto}
+    .float-whatsapp:hover,.back-top:hover{transform:translateY(-4px)}
+
+    .service-page{
+      position:fixed;
+      inset:0;
+      z-index:200;
+      background:
+        radial-gradient(circle at 20% 20%,rgba(18,240,220,.15),transparent 28%),
+        radial-gradient(circle at 80% 65%,rgba(0,167,216,.18),transparent 30%),
+        #07111b;
+      color:#fff;
+      display:none;
+      overflow:auto;
+      padding:22px;
+    }
+    .service-page.open{display:block;animation:fadeIn .2s ease both}
+    @keyframes fadeIn{from{opacity:0}to{opacity:1}}
+    .service-page-card{
+      width:min(980px,100%);
+      margin:32px auto;
+      border-radius:32px;
+      background:rgba(255,255,255,.08);
+      border:1px solid rgba(255,255,255,.16);
+      box-shadow:0 30px 80px rgba(0,0,0,.35);
+      backdrop-filter:blur(18px);
+      overflow:hidden;
+      animation:modalIn .32s ease both;
+    }
+    @keyframes modalIn{
+      from{opacity:0;transform:translateY(25px) scale(.97)}
+      to{opacity:1;transform:translateY(0) scale(1)}
+    }
+    .service-page-head{
+      padding:28px;
+      background:linear-gradient(135deg,rgba(8,120,184,.85),rgba(18,240,220,.40));
+      position:relative;
+    }
+    .close-detail{
+      position:absolute;
+      left:18px;
+      top:18px;
+      width:44px;
+      height:44px;
+      border:0;
+      border-radius:14px;
+      cursor:pointer;
+      background:rgba(255,255,255,.15);
+      color:#fff;
+      font-size:24px;
+    }
+    body.en .close-detail{left:auto;right:18px}
+    .detail-ico{
+      width:72px;
+      height:72px;
+      border-radius:22px;
+      display:grid;
+      place-items:center;
+      background:rgba(255,255,255,.16);
+      font-size:34px;
+      margin-bottom:12px;
+    }
+    .service-page-head h2{
+      font-size:clamp(30px,5vw,50px);
+      line-height:1.3;
+      margin-bottom:8px;
+    }
+    .service-page-head p{color:#eaffff;width:min(760px,100%)}
+    .service-page-body{
+      padding:28px;
+      display:grid;
+      grid-template-columns:1fr .8fr;
+      gap:20px;
+    }
+    .detail-box{
+      background:rgba(255,255,255,.08);
+      border:1px solid rgba(255,255,255,.14);
+      border-radius:24px;
+      padding:20px;
+    }
+    body.en .detail-box{text-align:left}
+    .detail-box h3{margin-bottom:10px;font-size:22px}
+    .detail-box ul{list-style:none;display:grid;gap:10px}
+    .detail-box li{
+      padding:10px 12px;
+      border-radius:14px;
+      background:rgba(255,255,255,.08);
+      border:1px solid rgba(255,255,255,.10);
+      color:#edfaff;
+    }
+    .detail-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+    .detail-note{color:#c4d2df;font-size:14px;margin-top:10px}
+
+    .hidden{display:none!important}
+    .reveal{opacity:0;transform:translateY(24px);transition:.7s}
+    .reveal.show{opacity:1;transform:translateY(0)}
+
+    @media(max-width:1100px){
+      .nav{
+        position:fixed;
+        top:92px;
+        right:0;
+        width:310px;
+        max-width:86vw;
+        height:calc(100vh - 92px);
+        background:#fff;
+        flex-direction:column;
+        align-items:stretch;
+        padding:14px;
+        box-shadow:-14px 15px 35px rgba(0,0,0,.12);
+        transform:translateX(105%);
+        transition:.25s;
+        overflow:auto;
+      }
+      body.en .nav{
+        right:auto;
+        left:0;
+        transform:translateX(-105%);
+        box-shadow:14px 15px 35px rgba(0,0,0,.12);
+      }
+      .nav.open{transform:translateX(0)}
+      .nav a{padding:13px 10px;border-bottom:1px solid #edf2f5}
+      .menu{display:block}
+      .header .btn-primary{display:none}
+      .services-grid{grid-template-columns:repeat(2,1fr)}
+      .branches-grid{grid-template-columns:repeat(3,1fr)}
+      .feature-panel,.forms,.footer-grid,.service-page-body{grid-template-columns:1fr}
+    }
+
+    @media(max-width:700px){
+      .container{width:min(100% - 22px,1180px)}
+      .topbar .container{justify-content:center;text-align:center}
+      .topbar .hide-small{display:none}
+      .header .container{min-height:78px}
+      .brand h1{font-size:16px}
+      .brand small{font-size:12px}
+      .logo-img{width:54px;height:54px;border-radius:15px}
+      .nav{top:78px;height:calc(100vh - 78px)}
+      .hero{min-height:640px}
+      .orb{width:380px;height:380px}
+      .hero-logo-watermark{width:300px;height:300px}
+      .hero h2{font-size:38px}
+      .section{padding:58px 0}
+      .services-grid,.branches-grid{grid-template-columns:1fr}
+      .service-tools{flex-direction:column}
+      .service-tools button{min-height:46px}
+      .branch-card h3{min-height:auto}
+      .footer-grid{text-align:center}
+      .footer .logo-img{margin:auto auto 14px}
+      .service-page{padding:10px}
+      .service-page-card{margin:16px auto;border-radius:24px}
+      .service-page-head,.service-page-body{padding:20px}
+      .float-whatsapp{right:12px;bottom:12px;font-size:13px;padding:12px 14px}
+      .back-top{left:12px;bottom:12px}
+      .header-actions{gap:5px}
+      .lang-btn{padding:10px 11px;font-size:13px}
+    }
+  </style>
+</head>
+
+<body>
+  <div class="topbar">
+    <div class="container">
+      <span data-i18n="top_1">مسار متكامل — وجهة واحدة</span>
+      <span class="hide-small" data-i18n="top_2">خدمات إلكترونية داخل مدينة السادات</span>
+      <span class="tag" data-i18n="lang_badge">العربية 🇪🇬</span>
+    </div>
+  </div>
+
+  <header class="header">
+    <div class="container">
+      <a href="#home" class="brand">
+        <img class="logo-img" src="assets/facebook-office-logo.jpg" alt="مكتب فيسبوك للخدمات الإلكترونية" />
+        <div>
+          <h1 data-i18n="brand_title">مكتب فيسبوك</h1>
+          <small data-i18n="brand_subtitle">للخدمات الإلكترونية</small>
+        </div>
+      </a>
+
+      <nav class="nav" id="nav">
+        <a href="#home" class="active" data-i18n="nav_home">الرئيسية</a>
+        <a href="#services" data-i18n="nav_services">الخدمات</a>
+        <a href="#housing" data-i18n="nav_housing">الإسكان</a>
+        <a href="#branches" data-i18n="nav_branches">الفروع والخريطة</a>
+        <a href="#reviews" data-i18n="nav_reviews">التقييم</a>
+        <a href="#contact" data-i18n="nav_contact">رسالة</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="btn lang-btn" id="langBtn" type="button">English</button>
+        <a class="btn btn-primary" href="https://wa.me/201065009484" target="_blank" rel="noopener" data-i18n="header_whatsapp">واتساب سوق سيلو</a>
+        <button class="menu" id="menuBtn" aria-label="فتح القائمة">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="orb"></div>
+      <img class="hero-logo-watermark" src="assets/facebook-office-logo.jpg" alt="" loading="lazy" />
+      <div class="light-line"></div>
+      <div class="container">
+        <div class="future-pill" data-i18n="hero_pill">⚡ مكتب خدمات بشكل أسرع وأوضح</div>
+        <h2><span data-i18n="hero_title_1">مكتب</span> <strong data-i18n="hero_title_2">فيسبوك</strong><br><span data-i18n="hero_title_3">للخدمات الإلكترونية</span></h2>
+        <p data-i18n="hero_text">خدماتك في مكان واحد: إسكان، أراضي، تقنين، تموين، تعليم، عدادات، طباعة، CV وخدمات إلكترونية.</p>
+
+        <div class="quick-services">
+          <span data-i18n="chip_1">إسكان وأراضي</span>
+          <span data-i18n="chip_2">تقنين</span>
+          <span data-i18n="chip_3">تموين</span>
+          <span data-i18n="chip_4">تعليم</span>
+          <span data-i18n="chip_5">طباعة ودعاية</span>
+          <span data-i18n="chip_6">CV</span>
+        </div>
+
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#services" data-i18n="hero_btn_1">اختار خدمتك</a>
+          <a class="btn btn-ghost" href="#branches" data-i18n="hero_btn_2">شوف أقرب فرع</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section dark" id="services">
+      <div class="container">
+        <div class="title reveal">
+          <div class="mark">✓</div>
+          <h2 data-i18n="services_title">الخدمات المتاحة</h2>
+          <p data-i18n="services_desc">اضغط على أي خدمة هتفتحلك صفحة تفاصيل مختصرة، وفي آخرها زر واتساب.</p>
+        </div>
+
+        <div class="service-tools reveal">
+          <input id="serviceSearch" type="search" data-i18n-placeholder="search_placeholder" placeholder="ابحث هنا... إسكان، تقنين، تموين، CV" />
+          <button type="button" data-i18n="search_btn">بحث</button>
+        </div>
+
+        <div class="services-grid" id="servicesGrid">
+          <article class="service-card reveal" data-service="housing" data-search="الإسكان الأراضي تقديم متابعة استعلام حجز شقق housing lands apartments">
+            <div class="ico">🏢</div>
+            <h3 data-i18n="card_housing_title">الإسكان والأراضي</h3>
+            <p data-i18n="card_housing_text">تقديم، متابعة، استعلام، مراجعة بيانات.</p>
+            <span class="open-more" data-i18n="open_details">اضغط للتفاصيل ←</span>
+          </article>
+
+          <article class="service-card reveal" data-service="beit" data-search="بيت الوطن بيتك في مصر مغتربين beit el watan egypt">
+            <div class="ico">🌍</div>
+            <h3 data-i18n="card_beit_title">بيت الوطن وبيتك في مصر</h3>
+            <p data-i18n="card_beit_text">متابعة الطروحات وتجهيز البيانات.</p>
+            <span class="open-more" data-i18n="open_details">اضغط للتفاصيل ←</span>
+          </article>
+
+          <article class="service-card reveal" data-service="legalization" data-search="التقنين أراضي الدولة ملف مستندات legalization">
+            <div class="ico">📁</div>
+            <h3 data-i18n="card_legalization_title">التقنين</h3>
+            <p data-i18n="card_legalization_text">ملفك، أوراقك، ومتابعة الطلب.</p>
+            <span class="open-more" data-i18n="open_details">اضغط للتفاصيل ←</span>
+          </article>
+
+          <article class="service-card reveal" data-service="tamween" data-search="تموين فصل اجتماعي نقل الزوجة بدل فاقد تالف ration">
+            <div class="ico">🧾</div>
+            <h3 data-i18n="card_tamween_title">التموين</h3>
+            <p data-i18n="card_tamween_text">فصل، نقل، بدل فاقد وتالف.</p>
+            <span class="open-more" data-i18n="open_details">اضغط للتفاصيل ←</span>
+          </article>
+
+          <article class="service-card reveal" data-service="education" data-search="تعليم مدارس تنسيق أزهر طلاب education schools">
+            <div class="ico">🎓</div>
+            <h3 data-i18n="card_education_title">التعليم</h3>
+            <p data-i18n="card_education_text">مدارس، تنسيق، أزهر وملفات.</p>
+            <span class="open-more" data-i18n="open_details">اضغط للتفاصيل ←</span>
+          </article>
+
+          <article class="service-card reveal" data-service="digital" data-search="مصر الرقمية خدمات حكومية منصات digital government">
+            <div class="ico">💻</div>
+            <h3 data-i18n="card_digital_title">الخدمات الحكومية</h3>
+            <p data-i18n="card_digital_text">منصات، حسابات، استعلامات ورفع.</p>
+            <span class="open-more" data-i18n="open_details">اضغط للتفاصيل ←</span>
+          </article>
+
+          <article class="service-card reveal" data-service="meters" data-search="عداد كهرباء مياه غاز مرافق meters utility">
+            <div class="ico">⚡</div>
+            <h3 data-i18n="card_meters_title">العدادات والمرافق</h3>
+            <p data-i18n="card_meters_text">كهرباء، مياه، غاز ومتابعة.</p>
+            <span class="open-more" data-i18n="open_details">اضغط للتفاصيل ←</span>
+          </article>
+
+          <article class="service-card reveal" data-service="print" data-search="طباعة دعاية إعلان كروت بانرات منيوهات printing ads">
+            <div class="ico">🖨️</div>
+            <h3 data-i18n="card_print_title">الطباعة والدعاية</h3>
+            <p data-i18n="card_print_text">كروت، بانرات، يفط وتصميمات.</p>
+            <span class="open-more" data-i18n="open_details">اضغط للتفاصيل ←</span>
+          </article>
+
+          <article class="service-card reveal" data-service="cv" data-search="CV سيرة ذاتية وظائف ATS resume cv">
+            <div class="ico">💼</div>
+            <h3 data-i18n="card_cv_title">CV احترافي</h3>
+            <p data-i18n="card_cv_text">سيرة ذاتية مرتبة للتقديم.</p>
+            <span class="open-more" data-i18n="open_details">اضغط للتفاصيل ←</span>
+          </article>
+
+          <article class="service-card reveal" data-service="jobs" data-search="وظائف مسابقات تقديم حكومي jobs">
+            <div class="ico">📌</div>
+            <h3 data-i18n="card_jobs_title">وظائف ومسابقات</h3>
+            <p data-i18n="card_jobs_text">متابعة وتجهيز تقديمات الوظائف.</p>
+            <span class="open-more" data-i18n="open_details">اضغط للتفاصيل ←</span>
+          </article>
+
+          <article class="service-card reveal" data-service="research" data-search="أبحاث تقارير كتابة طباعة تصوير مستندات reports research">
+            <div class="ico">✍️</div>
+            <h3 data-i18n="card_research_title">أبحاث وتقارير</h3>
+            <p data-i18n="card_research_text">كتابة وتجهيز وطباعة الملفات.</p>
+            <span class="open-more" data-i18n="open_details">اضغط للتفاصيل ←</span>
+          </article>
+
+          <article class="service-card reveal" data-service="other" data-search="خدمات إلكترونية متنوعة ملفات تصوير رفع other services">
+            <div class="ico">✨</div>
+            <h3 data-i18n="card_other_title">خدمات متنوعة</h3>
+            <p data-i18n="card_other_text">أي خدمة إلكترونية محتاجها اسألنا.</p>
+            <span class="open-more" data-i18n="open_details">اضغط للتفاصيل ←</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="housing">
+      <div class="container">
+        <div class="feature-panel reveal">
+          <div>
+            <h2 data-i18n="housing_panel_title">الإسكان محتاج متابعة مش تسجيل وخلاص</h2>
+            <p data-i18n="housing_panel_text">بنساعدك تراجع بياناتك، تفهم موقفك، وتجهز المطلوب قبل أي خطوة.</p>
+            <a class="btn btn-ghost" href="javascript:void(0)" onclick="openService('housing')" data-i18n="housing_panel_btn">افتح تفاصيل الإسكان</a>
+          </div>
+          <ul class="mini-list">
+            <li data-i18n="housing_li_1">✅ مراجعة بيانات قبل التقديم</li>
+            <li data-i18n="housing_li_2">✅ متابعة الطلب والاستعلام</li>
+            <li data-i18n="housing_li_3">✅ تجهيز الأوراق المطلوبة</li>
+            <li data-i18n="housing_li_4">✅ واتساب مباشر للفرع</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section dark" id="branches">
+      <div class="container">
+        <div class="title reveal">
+          <div class="mark">📍</div>
+          <h2 data-i18n="branches_title">الفروع والخريطة</h2>
+          <p data-i18n="branches_desc">اضغط على “الخريطة” لأي فرع وهيفتحلك المكان على Google Maps.</p>
+        </div>
+
+        <div class="branches-grid">
+          <div class="branch-card reveal">
+            <h3 data-i18n="branch_1">المنطقة الرابعة / سوق سيلو</h3>
+            <span class="phone">01065009484</span>
+            <p class="branch-address" data-i18n="branch_hint_1">هيفتحلك موقع فرع سوق سيلو على الخريطة مباشرة</p>
+            <div class="branch-actions">
+              <a class="whats" href="https://wa.me/201065009484" target="_blank" rel="noopener" data-i18n="whatsapp">واتساب</a>
+              <a class="map" title="افتح الموقع على Google Maps" href="https://www.google.com/maps/search/?api=1&query=%D9%85%D9%83%D8%AA%D8%A8%20%D9%81%D9%8A%D8%B3%D8%A8%D9%88%D9%83%20%D9%84%D9%84%D8%AE%D8%AF%D9%85%D8%A7%D8%AA%20%D8%A7%D9%84%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A%D8%A9%20%D8%B3%D9%88%D9%82%20%D8%B3%D9%8A%D9%84%D9%88%20%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D8%A7%D9%84%D8%B3%D8%A7%D8%AF%D8%A7%D8%AA" target="_blank" rel="noopener" data-i18n="map_branch_1">افتح خريطة فرع سوق سيلو</a>
+            </div>
+          </div>
+
+          <div class="branch-card reveal">
+            <h3 data-i18n="branch_2">المنطقة الأولى / السوق التجاري</h3>
+            <span class="phone">01019830727</span>
+            <p class="branch-address" data-i18n="branch_hint_2">هيفتحلك موقع فرع المنطقة الأولى على الخريطة</p>
+            <div class="branch-actions">
+              <a class="whats" href="https://wa.me/201019830727" target="_blank" rel="noopener" data-i18n="whatsapp">واتساب</a>
+              <a class="map" title="افتح الموقع على Google Maps" href="https://www.google.com/maps/search/?api=1&query=%D9%85%D9%83%D8%AA%D8%A8%20%D9%81%D9%8A%D8%B3%D8%A8%D9%88%D9%83%20%D8%A7%D9%84%D9%85%D9%86%D8%B7%D9%82%D8%A9%20%D8%A7%D9%84%D8%A3%D9%88%D9%84%D9%89%20%D8%A7%D9%84%D8%B3%D9%88%D9%82%20%D8%A7%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D9%8A%20%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D8%A7%D9%84%D8%B3%D8%A7%D8%AF%D8%A7%D8%AA" target="_blank" rel="noopener" data-i18n="map_branch_2">افتح خريطة فرع المنطقة الأولى</a>
+            </div>
+          </div>
+
+          <div class="branch-card reveal">
+            <h3 data-i18n="branch_3">المنطقة التاسعة / مول سيلو</h3>
+            <span class="phone">01013895131</span>
+            <p class="branch-address" data-i18n="branch_hint_3">هيفتحلك موقع فرع مول سيلو على الخريطة</p>
+            <div class="branch-actions">
+              <a class="whats" href="https://wa.me/201013895131" target="_blank" rel="noopener" data-i18n="whatsapp">واتساب</a>
+              <a class="map" title="افتح الموقع على Google Maps" href="https://www.google.com/maps/search/?api=1&query=%D9%85%D9%83%D8%AA%D8%A8%20%D9%81%D9%8A%D8%B3%D8%A8%D9%88%D9%83%20%D9%85%D9%88%D9%84%20%D8%B3%D9%8A%D9%84%D9%88%20%D8%A7%D9%84%D9%85%D9%86%D8%B7%D9%82%D8%A9%20%D8%A7%D9%84%D8%AA%D8%A7%D8%B3%D8%B9%D8%A9%20%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D8%A7%D9%84%D8%B3%D8%A7%D8%AF%D8%A7%D8%AA" target="_blank" rel="noopener" data-i18n="map_branch_3">افتح خريطة فرع مول سيلو</a>
+            </div>
+          </div>
+
+          <div class="branch-card reveal">
+            <h3 data-i18n="branch_4">مول بيراميدز / الدور الأرضي</h3>
+            <span class="phone">01028511434</span>
+            <p class="branch-address" data-i18n="branch_hint_4">هيفتحلك موقع فرع مول بيراميدز على الخريطة</p>
+            <div class="branch-actions">
+              <a class="whats" href="https://wa.me/201028511434" target="_blank" rel="noopener" data-i18n="whatsapp">واتساب</a>
+              <a class="map" title="افتح الموقع على Google Maps" href="https://maps.app.goo.gl/yZy62s2vxRTqcb6C6" target="_blank" rel="noopener" data-i18n="map_branch_4">افتح خريطة فرع مول بيراميدز</a>
+            </div>
+          </div>
+
+          <div class="branch-card reveal">
+            <h3 data-i18n="branch_5">فرع الزيتون / قريبًا</h3>
+            <span class="phone" data-i18n="soon_phone">رقم الهاتف قريبًا</span>
+            <p class="branch-address" data-i18n="branch_hint_5">الخريطة هتفتحلك منطقة الزيتون، والفرع مكتوب قريبًا</p>
+            <div class="branch-actions">
+              <span class="soon" data-i18n="soon">قريبًا</span>
+              <a class="map" title="افتح الموقع على Google Maps" href="https://www.google.com/maps/search/?api=1&query=%D8%A7%D9%84%D8%B2%D9%8A%D8%AA%D9%88%D9%86%20%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D8%A7%D9%84%D8%B3%D8%A7%D8%AF%D8%A7%D8%AA" target="_blank" rel="noopener" data-i18n="map_branch_5">افتح خريطة منطقة الزيتون</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="reviews">
+      <div class="container">
+        <div class="title reveal">
+          <div class="mark">💬</div>
+          <h2 data-i18n="reviews_title">رأيك يهمنا</h2>
+          <p data-i18n="reviews_desc">اكتب تقييمك أو ابعت رسالة للمكتب مباشرة على واتساب.</p>
+        </div>
+
+        <div class="forms">
+          <div class="form-card reveal">
+            <h3 data-i18n="review_form_title">قيّم المكتب</h3>
+            <p data-i18n="review_form_desc">التقييم بيتحفظ على نفس الجهاز كتجربة داخل الموقع.</p>
+            <form id="reviewForm">
+              <div class="field">
+                <label for="reviewName" data-i18n="name_label">الاسم</label>
+                <input id="reviewName" required data-i18n-placeholder="name_placeholder" placeholder="اكتب اسمك" />
+              </div>
+              <div class="field">
+                <label for="reviewPhone" data-i18n="phone_label">رقم الهاتف</label>
+                <input id="reviewPhone" data-i18n-placeholder="phone_optional" placeholder="اختياري" />
+              </div>
+              <label data-i18n="rating_label">التقييم</label>
+              <div class="stars" id="stars">
+                <button type="button" class="star" data-value="1">★</button>
+                <button type="button" class="star" data-value="2">★</button>
+                <button type="button" class="star" data-value="3">★</button>
+                <button type="button" class="star" data-value="4">★</button>
+                <button type="button" class="star" data-value="5">★</button>
+              </div>
+              <div class="field">
+                <label for="reviewText" data-i18n="opinion_label">رأيك</label>
+                <textarea id="reviewText" required data-i18n-placeholder="opinion_placeholder" placeholder="اكتب رأيك هنا"></textarea>
+              </div>
+              <button class="btn btn-primary" type="submit" data-i18n="send_review">إرسال التقييم</button>
+              <div class="msg" id="reviewMsg" data-i18n="review_success">شكرًا لرأيك، تقييمك وصلنا ✅</div>
+            </form>
+            <div class="reviews-list" id="reviewsList"></div>
+          </div>
+
+          <div class="form-card reveal" id="contact">
+            <h3 data-i18n="contact_title">ابعتلنا رسالة</h3>
+            <p data-i18n="contact_desc">املأ البيانات، وهيفتح واتساب برسالة جاهزة لفرع سوق سيلو.</p>
+            <form id="contactForm">
+              <div class="field">
+                <label for="name" data-i18n="name_label">الاسم</label>
+                <input id="name" required data-i18n-placeholder="client_name_placeholder" placeholder="اسم العميل" />
+              </div>
+              <div class="field">
+                <label for="phone" data-i18n="phone_label">رقم الهاتف</label>
+                <input id="phone" required data-i18n-placeholder="contact_phone_placeholder" placeholder="رقم للتواصل" />
+              </div>
+              <div class="field">
+                <label for="service" data-i18n="service_label">الخدمة</label>
+                <select id="service" required>
+                  <option value="" data-i18n="service_select">اختار الخدمة</option>
+                  <option data-i18n="card_housing_title">الإسكان والأراضي</option>
+                  <option data-i18n="card_beit_title">بيت الوطن وبيتك في مصر</option>
+                  <option data-i18n="card_legalization_title">التقنين</option>
+                  <option data-i18n="card_tamween_title">التموين</option>
+                  <option data-i18n="card_education_title">التعليم</option>
+                  <option data-i18n="card_digital_title">الخدمات الحكومية</option>
+                  <option data-i18n="card_meters_title">العدادات والمرافق</option>
+                  <option data-i18n="card_print_title">الطباعة والدعاية</option>
+                  <option data-i18n="card_cv_title">CV احترافي</option>
+                  <option data-i18n="card_other_title">خدمات متنوعة</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="message" data-i18n="message_label">الرسالة</label>
+                <textarea id="message" required data-i18n-placeholder="message_placeholder" placeholder="اكتب المطلوب باختصار"></textarea>
+              </div>
+              <button class="btn btn-primary" type="submit" data-i18n="send_whatsapp">إرسال على واتساب</button>
+              <div class="msg" id="contactMsg" data-i18n="contact_success">تمام، جاري فتح واتساب ✅</div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <img class="logo-img" src="assets/facebook-office-logo.jpg" alt="مكتب فيسبوك للخدمات الإلكترونية" loading="lazy" />
+          <h2 data-i18n="footer_title">مكتب فيسبوك للخدمات الإلكترونية</h2>
+          <p data-i18n="footer_desc">معاك خطوة بخطوة — خدمات إلكترونية، إسكان، تقنين، تموين، تعليم، طباعة ودعاية.</p>
+        </div>
+        <div>
+          <h3 data-i18n="quick_links">روابط سريعة</h3>
+          <ul>
+            <li><a href="#services" data-i18n="nav_services">الخدمات</a></li>
+            <li><a href="#branches" data-i18n="nav_branches">الفروع والخريطة</a></li>
+            <li><a href="#reviews" data-i18n="nav_reviews">التقييم</a></li>
+            <li><a href="#contact" data-i18n="nav_contact">رسالة</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 data-i18n="branch_numbers">أرقام الفروع</h3>
+          <ul class="footer-contacts">
+            <li class="footer-contact">
+              <span data-i18n="branch_1">المنطقة الرابعة / سوق سيلو</span>
+              <b>01065009484</b>
+            </li>
+            <li class="footer-contact">
+              <span data-i18n="branch_2">المنطقة الأولى / السوق التجاري</span>
+              <b>01019830727</b>
+            </li>
+            <li class="footer-contact">
+              <span data-i18n="branch_3">المنطقة التاسعة / مول سيلو</span>
+              <b>01013895131</b>
+            </li>
+            <li class="footer-contact">
+              <span data-i18n="branch_4">مول بيراميدز / الدور الأرضي</span>
+              <b>01028511434</b>
+            </li>
+            <li class="footer-contact">
+              <span data-i18n="branch_5">فرع الزيتون / قريبًا</span>
+              <b data-i18n="soon_phone">رقم الهاتف قريبًا</b>
+            </li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom" data-i18n="copyright">© جميع الحقوق محفوظة لمكتب فيسبوك للخدمات الإلكترونية</div>
+    </div>
+  </footer>
+
+  <section class="service-page" id="servicePage" aria-hidden="true">
+    <div class="service-page-card">
+      <div class="service-page-head">
+        <button class="close-detail" id="closeDetail" aria-label="إغلاق">×</button>
+        <div class="detail-ico" id="detailIcon">🏢</div>
+        <h2 id="detailTitle">الخدمة</h2>
+        <p id="detailIntro">تفاصيل الخدمة</p>
+      </div>
+      <div class="service-page-body">
+        <div class="detail-box">
+          <h3 data-i18n="detail_help_title">بنساعدك في إيه؟</h3>
+          <ul id="detailList"></ul>
+        </div>
+        <div class="detail-box">
+          <h3 data-i18n="detail_start_title">ابدأ الخدمة</h3>
+          <p id="detailText">ابعتلنا على واتساب وهنرد عليك.</p>
+          <div class="detail-actions">
+            <button class="btn btn-primary" id="detailWhatsapp" data-i18n="detail_whatsapp">راسلنا واتساب</button>
+            <button class="btn btn-ghost" id="detailBack" data-i18n="detail_back">رجوع للخدمات</button>
+          </div>
+          <p class="detail-note" data-i18n="detail_note">الرسالة هتتبعت لفرع سوق سيلو، وتقدر تختار أي فرع من قسم الفروع.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <a class="float-whatsapp" href="https://wa.me/201065009484" target="_blank" rel="noopener" data-i18n="float_whatsapp">💬 تواصل معنا</a>
+  <button class="back-top" id="backTop" aria-label="الرجوع للأعلى">↑</button>
+
+  <script>
+    const mainWhatsAppNumber = "201065009484";
+    let currentLang = localStorage.getItem("facebookOfficeLang") || "ar";
+
+    const translations = {
+      ar: {
+        top_1:"مسار متكامل — وجهة واحدة", top_2:"خدمات إلكترونية داخل مدينة السادات", lang_badge:"العربية 🇪🇬",
+        brand_title:"مكتب فيسبوك", brand_subtitle:"للخدمات الإلكترونية",
+        nav_home:"الرئيسية", nav_services:"الخدمات", nav_housing:"الإسكان", nav_branches:"الفروع والخريطة", nav_reviews:"التقييم", nav_contact:"رسالة",
+        header_whatsapp:"واتساب سوق سيلو",
+        hero_pill:"⚡ مكتب خدمات بشكل أسرع وأوضح", hero_title_1:"مكتب", hero_title_2:"فيسبوك", hero_title_3:"للخدمات الإلكترونية",
+        hero_text:"خدماتك في مكان واحد: إسكان، أراضي، تقنين، تموين، تعليم، عدادات، طباعة، CV وخدمات إلكترونية.",
+        chip_1:"إسكان وأراضي", chip_2:"تقنين", chip_3:"تموين", chip_4:"تعليم", chip_5:"طباعة ودعاية", chip_6:"CV",
+        hero_btn_1:"اختار خدمتك", hero_btn_2:"شوف أقرب فرع",
+        services_title:"الخدمات المتاحة", services_desc:"اضغط على أي خدمة هتفتحلك صفحة تفاصيل مختصرة، وفي آخرها زر واتساب.",
+        search_placeholder:"ابحث هنا... إسكان، تقنين، تموين، CV", search_btn:"بحث", open_details:"اضغط للتفاصيل ←",
+        card_housing_title:"الإسكان والأراضي", card_housing_text:"تقديم، متابعة، استعلام، مراجعة بيانات.",
+        card_beit_title:"بيت الوطن وبيتك في مصر", card_beit_text:"متابعة الطروحات وتجهيز البيانات.",
+        card_legalization_title:"التقنين", card_legalization_text:"ملفك، أوراقك، ومتابعة الطلب.",
+        card_tamween_title:"التموين", card_tamween_text:"فصل، نقل، بدل فاقد وتالف.",
+        card_education_title:"التعليم", card_education_text:"مدارس، تنسيق، أزهر وملفات.",
+        card_digital_title:"الخدمات الحكومية", card_digital_text:"منصات، حسابات، استعلامات ورفع.",
+        card_meters_title:"العدادات والمرافق", card_meters_text:"كهرباء، مياه، غاز ومتابعة.",
+        card_print_title:"الطباعة والدعاية", card_print_text:"كروت، بانرات، يفط وتصميمات.",
+        card_cv_title:"CV احترافي", card_cv_text:"سيرة ذاتية مرتبة للتقديم.",
+        card_jobs_title:"وظائف ومسابقات", card_jobs_text:"متابعة وتجهيز تقديمات الوظائف.",
+        card_research_title:"أبحاث وتقارير", card_research_text:"كتابة وتجهيز وطباعة الملفات.",
+        card_other_title:"خدمات متنوعة", card_other_text:"أي خدمة إلكترونية محتاجها اسألنا.",
+        housing_panel_title:"الإسكان محتاج متابعة مش تسجيل وخلاص", housing_panel_text:"بنساعدك تراجع بياناتك، تفهم موقفك، وتجهز المطلوب قبل أي خطوة.", housing_panel_btn:"افتح تفاصيل الإسكان",
+        housing_li_1:"✅ مراجعة بيانات قبل التقديم", housing_li_2:"✅ متابعة الطلب والاستعلام", housing_li_3:"✅ تجهيز الأوراق المطلوبة", housing_li_4:"✅ واتساب مباشر للفرع",
+        branches_title:"الفروع والخريطة", branches_desc:"اضغط على “الخريطة” لأي فرع وهيفتحلك المكان على Google Maps.",
+        branch_1:"المنطقة الرابعة / سوق سيلو", branch_2:"المنطقة الأولى / السوق التجاري", branch_3:"المنطقة التاسعة / مول سيلو", branch_4:"مول بيراميدز / الدور الأرضي", branch_5:"فرع الزيتون / قريبًا",
+        branch_hint_1:"هيفتحلك موقع فرع سوق سيلو على الخريطة مباشرة", branch_hint_2:"هيفتحلك موقع فرع المنطقة الأولى على الخريطة", branch_hint_3:"هيفتحلك موقع فرع مول سيلو على الخريطة", branch_hint_4:"هيفتحلك موقع فرع مول بيراميدز على الخريطة", branch_hint_5:"الخريطة هتفتحلك منطقة الزيتون، والفرع مكتوب قريبًا",
+        whatsapp:"واتساب", map:"الخريطة", map_branch_1:"افتح خريطة فرع سوق سيلو", map_branch_2:"افتح خريطة فرع المنطقة الأولى", map_branch_3:"افتح خريطة فرع مول سيلو", map_branch_4:"افتح خريطة فرع مول بيراميدز", map_branch_5:"افتح خريطة منطقة الزيتون", soon:"قريبًا", soon_phone:"رقم الهاتف قريبًا",
+        reviews_title:"رأيك يهمنا", reviews_desc:"اكتب تقييمك أو ابعت رسالة للمكتب مباشرة على واتساب.",
+        review_form_title:"قيّم المكتب", review_form_desc:"التقييم بيتحفظ على نفس الجهاز كتجربة داخل الموقع.",
+        name_label:"الاسم", phone_label:"رقم الهاتف", name_placeholder:"اكتب اسمك", phone_optional:"اختياري", rating_label:"التقييم",
+        opinion_label:"رأيك", opinion_placeholder:"اكتب رأيك هنا", send_review:"إرسال التقييم", review_success:"شكرًا لرأيك، تقييمك وصلنا ✅",
+        contact_title:"ابعتلنا رسالة", contact_desc:"املأ البيانات، وهيفتح واتساب برسالة جاهزة لفرع سوق سيلو.",
+        client_name_placeholder:"اسم العميل", contact_phone_placeholder:"رقم للتواصل", service_label:"الخدمة", service_select:"اختار الخدمة",
+        message_label:"الرسالة", message_placeholder:"اكتب المطلوب باختصار", send_whatsapp:"إرسال على واتساب", contact_success:"تمام، جاري فتح واتساب ✅",
+        footer_title:"مكتب فيسبوك للخدمات الإلكترونية", footer_desc:"معاك خطوة بخطوة — خدمات إلكترونية، إسكان، تقنين، تموين، تعليم، طباعة ودعاية.",
+        quick_links:"روابط سريعة", branch_numbers:"أرقام الفروع والتفاصيل", zeitoun_footer:"فرع الزيتون: قريبًا", copyright:"© جميع الحقوق محفوظة لمكتب فيسبوك للخدمات الإلكترونية",
+        detail_help_title:"بنساعدك في إيه؟", detail_start_title:"ابدأ الخدمة", detail_whatsapp:"راسلنا واتساب", detail_back:"رجوع للخدمات",
+        detail_note:"الرسالة هتتبعت لفرع سوق سيلو، وتقدر تختار أي فرع من قسم الفروع.", float_whatsapp:"💬 تواصل معنا",
+        no_reviews_title:"لسه مفيش تقييمات", no_reviews_text:"أول تقييم هيتعرض هنا."
+      },
+      en: {
+        top_1:"One integrated path — one destination", top_2:"Electronic services in Sadat City", lang_badge:"English 🇬🇧",
+        brand_title:"Facebook Office", brand_subtitle:"For Electronic Services",
+        nav_home:"Home", nav_services:"Services", nav_housing:"Housing", nav_branches:"Branches & Maps", nav_reviews:"Reviews", nav_contact:"Message",
+        header_whatsapp:"WhatsApp Silo Market",
+        hero_pill:"⚡ Faster and clearer service office", hero_title_1:"Facebook", hero_title_2:"Office", hero_title_3:"For Electronic Services",
+        hero_text:"All your services in one place: housing, lands, legalization, ration cards, education, meters, printing, CVs, and digital services.",
+        chip_1:"Housing & Lands", chip_2:"Legalization", chip_3:"Ration Cards", chip_4:"Education", chip_5:"Printing & Ads", chip_6:"CV",
+        hero_btn_1:"Choose your service", hero_btn_2:"Find nearest branch",
+        services_title:"Available Services", services_desc:"Click any service to open a short details page with a WhatsApp button.",
+        search_placeholder:"Search here... housing, legalization, ration, CV", search_btn:"Search", open_details:"Open details →",
+        card_housing_title:"Housing & Lands", card_housing_text:"Applications, follow-up, inquiries, data review.",
+        card_beit_title:"Beit Al Watan & Beitak Fi Masr", card_beit_text:"Offer follow-up and data preparation.",
+        card_legalization_title:"Land Legalization", card_legalization_text:"Files, papers, and request follow-up.",
+        card_tamween_title:"Ration Card Services", card_tamween_text:"Separation, transfer, lost/damaged replacement.",
+        card_education_title:"Education", card_education_text:"Schools, coordination, Azhar, and files.",
+        card_digital_title:"Government Services", card_digital_text:"Platforms, accounts, inquiries, and uploads.",
+        card_meters_title:"Meters & Utilities", card_meters_text:"Electricity, water, gas, and follow-up.",
+        card_print_title:"Printing & Advertising", card_print_text:"Cards, banners, signs, and designs.",
+        card_cv_title:"Professional CV", card_cv_text:"Organized resume for job applications.",
+        card_jobs_title:"Jobs & Competitions", card_jobs_text:"Following and preparing job applications.",
+        card_research_title:"Research & Reports", card_research_text:"Writing, preparing, and printing files.",
+        card_other_title:"Other Services", card_other_text:"Ask us about any digital service you need.",
+        housing_panel_title:"Housing needs follow-up, not just registration", housing_panel_text:"We help you review your data, understand your status, and prepare before any step.", housing_panel_btn:"Open housing details",
+        housing_li_1:"✅ Data review before applying", housing_li_2:"✅ Request follow-up and inquiries", housing_li_3:"✅ Preparing required papers", housing_li_4:"✅ Direct WhatsApp branch contact",
+        branches_title:"Branches & Maps", branches_desc:"Click “Map” for any branch to open it on Google Maps.",
+        branch_1:"Area 4 / Silo Market", branch_2:"Area 1 / Commercial Market", branch_3:"Area 9 / Silo Mall", branch_4:"Pyramids Mall / Ground Floor", branch_5:"El Zeitoun Branch / Soon",
+        branch_hint_1:"Opens Silo Market branch location on Google Maps", branch_hint_2:"Opens Area 1 branch location on Google Maps", branch_hint_3:"Opens Silo Mall branch location on Google Maps", branch_hint_4:"Opens Pyramids Mall branch location on Google Maps", branch_hint_5:"Opens El Zeitoun area. The branch is marked as coming soon.",
+        whatsapp:"WhatsApp", map:"Map", map_branch_1:"Open Silo Market Branch Map", map_branch_2:"Open Area 1 Branch Map", map_branch_3:"Open Silo Mall Branch Map", map_branch_4:"Open Pyramids Mall Branch Map", map_branch_5:"Open El Zeitoun Area Map", soon:"Soon", soon_phone:"Phone number soon",
+        reviews_title:"Your Opinion Matters", reviews_desc:"Write your review or send us a direct WhatsApp message.",
+        review_form_title:"Rate the office", review_form_desc:"The review is stored on this device as a website demo.",
+        name_label:"Name", phone_label:"Phone number", name_placeholder:"Write your name", phone_optional:"Optional", rating_label:"Rating",
+        opinion_label:"Your opinion", opinion_placeholder:"Write your opinion here", send_review:"Send review", review_success:"Thank you, your review was received ✅",
+        contact_title:"Send us a message", contact_desc:"Fill in the details and WhatsApp will open with a ready message to Silo Market branch.",
+        client_name_placeholder:"Client name", contact_phone_placeholder:"Contact phone", service_label:"Service", service_select:"Choose service",
+        message_label:"Message", message_placeholder:"Write what you need briefly", send_whatsapp:"Send on WhatsApp", contact_success:"Opening WhatsApp ✅",
+        footer_title:"Facebook Office for Electronic Services", footer_desc:"With you step by step — digital services, housing, legalization, ration cards, education, printing and advertising.",
+        quick_links:"Quick Links", branch_numbers:"Branch Numbers & Details", zeitoun_footer:"El Zeitoun: Soon", copyright:"© All rights reserved to Facebook Office for Electronic Services",
+        detail_help_title:"How can we help?", detail_start_title:"Start service", detail_whatsapp:"Message us on WhatsApp", detail_back:"Back to services",
+        detail_note:"The message will be sent to Silo Market branch, and you can choose another branch from the branches section.", float_whatsapp:"💬 Contact us",
+        no_reviews_title:"No reviews yet", no_reviews_text:"The first review will appear here."
+      }
+    };
+
+    const serviceDetails = {
+      ar: {
+        housing:{icon:"🏢",title:"الإسكان والأراضي",intro:"خدمة مهمة ومحتاجة ترتيب. بنساعدك تفهم المطلوب وتتابع خطواتك بدون لخبطة.",text:"عايز تقدم أو تتابع أو تستعلم؟ ابعت بياناتك ونراجعلك الموقف.",items:["تقديم ومتابعة واستعلام على خدمات الإسكان.","مراجعة البيانات قبل أي خطوة.","تجهيز المستندات المطلوبة.","متابعة الطلب بعد التسجيل.","توضيح الخطوة المناسبة حسب حالة العميل."]},
+        beit:{icon:"🌍",title:"بيت الوطن وبيتك في مصر",intro:"للمصريين بالخارج أو المتابعين للطروحات، نساعدك في تجهيز البيانات ومتابعة الحجز.",text:"ابعتلنا حالتك ونقولك تبدأ منين.",items:["متابعة الطروحات المتاحة.","تجهيز بيانات العميل.","مراجعة موقف الطلب.","متابعة خطوات الحجز والاستعلام.","شرح المطلوب ببساطة."]},
+        legalization:{icon:"📁",title:"التقنين",intro:"ملف التقنين محتاج ورق متظبط ومتابعة. إحنا بنرتب معاك الخطوات.",text:"لو عندك أرض وعايز تعرف موقف التقنين، ابعتلنا التفاصيل.",items:["تجهيز ومراجعة ملف التقنين.","مراجعة المستندات قبل الرفع.","متابعة حالة الطلب.","شرح النواقص المطلوبة.","تجهيز العميل قبل التقديم."]},
+        tamween:{icon:"🧾",title:"خدمات التموين",intro:"خدمات التموين الإلكترونية في مكان واحد وبطريقة واضحة.",text:"ابعت نوع خدمة التموين المطلوبة على واتساب.",items:["فصل اجتماعي.","نقل الزوجة على بطاقة الزوج.","بدل فاقد وبدل تالف.","نقل بطاقة التموين.","متابعة طلبات التموين."]},
+        education:{icon:"🎓",title:"الخدمات التعليمية",intro:"تقديمات تعليمية وملفات طلابية ومتابعة للطلبات.",text:"ابعت المرحلة أو نوع التقديم المطلوب.",items:["التقديم للمدارس الحكومية.","التقديم لمدارس الأزهر.","خدمات التنسيق.","تجهيز الملفات التعليمية.","متابعة الطلبات والاستعلام."]},
+        digital:{icon:"💻",title:"الخدمات الحكومية والمنصات",intro:"خدمات إلكترونية على المنصات الحكومية المختلفة.",text:"اكتب اسم الخدمة اللي محتاجها وهنرد عليك.",items:["إنشاء ومتابعة الحسابات.","خدمات مصر الرقمية.","استعلامات إلكترونية.","رفع ملفات ومستندات.","متابعة الطلبات الحكومية."]},
+        meters:{icon:"⚡",title:"العدادات والمرافق",intro:"خدمات العدادات والمرافق وتجهيز الأوراق المطلوبة.",text:"ابعت نوع العداد أو المرفق المطلوب.",items:["عداد كهرباء.","عداد مياه.","عداد غاز.","تجهيز المستندات.","متابعة الطلبات."]},
+        print:{icon:"🖨️",title:"الطباعة والدعاية والإعلان",intro:"تصميم وطباعة للشغل التجاري والشخصي.",text:"ابعت نوع التصميم أو الطباعة المطلوبة.",items:["كروت شخصية.","بانرات ويفط.","منيوهات ومطبوعات.","تصميمات سوشيال ميديا.","لوجو وهوية بصرية."]},
+        cv:{icon:"💼",title:"تصميم CV احترافي",intro:"سيرة ذاتية منظمة وواضحة تساعدك تقدم بشكل أفضل.",text:"ابعت بياناتك والوظيفة المستهدفة.",items:["تصميم CV مرتب.","صياغة بيانات بشكل واضح.","تنظيم الخبرات والمهارات.","نسخة مناسبة للطباعة والإرسال.","تجهيز سريع حسب البيانات."]},
+        jobs:{icon:"📌",title:"وظائف ومسابقات",intro:"متابعة وتجهيز لتقديمات الوظائف والمسابقات المتاحة.",text:"ابعت اسم الوظيفة أو المسابقة اللي عايز تقدم عليها.",items:["متابعة الإعلانات المتاحة.","تجهيز المستندات.","مراجعة البيانات.","تقديم إلكتروني عند الإتاحة.","متابعة الموقف."]},
+        research:{icon:"✍️",title:"أبحاث وتقارير",intro:"تجهيز وكتابة وتنسيق ملفات بشكل مرتب.",text:"ابعت المطلوب وعدد الصفحات أو الموضوع.",items:["كتابة أبحاث.","تقارير وتنسيق ملفات.","طباعة وتصوير.","تحويل ورفع مستندات.","تنسيق Word وPDF."]},
+        other:{icon:"✨",title:"خدمات إلكترونية متنوعة",intro:"لو الخدمة مش موجودة في الكروت، ابعتلنا وهنقولك ينفع نعملها ولا لا.",text:"اكتب الخدمة المطلوبة باختصار.",items:["رفع ملفات.","طباعة وتصوير.","تجهيز مستندات.","استعلامات ومتابعة.","خدمات حسب المتاح."]}
+      },
+      en: {
+        housing:{icon:"🏢",title:"Housing & Lands",intro:"An important service that needs proper steps. We help you understand the requirements and follow your case.",text:"Want to apply, follow up, or ask? Send your details and we will review your status.",items:["Housing applications and follow-up.","Reviewing data before any step.","Preparing required documents.","Following the request after registration.","Explaining the suitable next step."]},
+        beit:{icon:"🌍",title:"Beit Al Watan & Beitak Fi Masr",intro:"For Egyptians abroad and housing offers, we help with data preparation and booking follow-up.",text:"Send us your case and we will tell you where to start.",items:["Following available offers.","Preparing client data.","Reviewing request status.","Booking and inquiry follow-up.","Simple explanation of requirements."]},
+        legalization:{icon:"📁",title:"Land Legalization",intro:"Legalization files need organized papers and follow-up. We help you with the steps.",text:"If you have land and want to know the legalization status, send us the details.",items:["Preparing and reviewing the file.","Reviewing documents before upload.","Following request status.","Explaining missing requirements.","Preparing the client before application."]},
+        tamween:{icon:"🧾",title:"Ration Card Services",intro:"Electronic ration card services in one place.",text:"Send the required ration service on WhatsApp.",items:["Social separation.","Transferring wife to husband card.","Lost/damaged replacement.","Card transfer.","Request follow-up."]},
+        education:{icon:"🎓",title:"Education Services",intro:"Educational applications, student files, and follow-up.",text:"Send the education level or type of application.",items:["Public school applications.","Azhar school applications.","Coordination services.","Preparing educational files.","Requests and inquiries follow-up."]},
+        digital:{icon:"💻",title:"Government Digital Services",intro:"Digital services on different government platforms.",text:"Write the service name you need and we will reply.",items:["Creating and following accounts.","Digital Egypt services.","Electronic inquiries.","Uploading files and documents.","Following government requests."]},
+        meters:{icon:"⚡",title:"Meters & Utilities",intro:"Meters and utilities services with required papers preparation.",text:"Send the meter or utility type you need.",items:["Electricity meter.","Water meter.","Gas meter.","Preparing documents.","Request follow-up."]},
+        print:{icon:"🖨️",title:"Printing & Advertising",intro:"Design and printing for business and personal needs.",text:"Send the design or printing type you need.",items:["Business cards.","Banners and signs.","Menus and prints.","Social media designs.","Logo and branding."]},
+        cv:{icon:"💼",title:"Professional CV",intro:"An organized resume that helps you apply better.",text:"Send your data and target job.",items:["Clean CV design.","Clear data writing.","Organizing experience and skills.","Printable and shareable copy.","Fast preparation based on data."]},
+        jobs:{icon:"📌",title:"Jobs & Competitions",intro:"Follow-up and preparation for available jobs and competitions.",text:"Send the job or competition name you want to apply for.",items:["Following available announcements.","Preparing documents.","Reviewing data.","Online application when available.","Status follow-up."]},
+        research:{icon:"✍️",title:"Research & Reports",intro:"Writing, preparing, and formatting files.",text:"Send the topic or number of pages required.",items:["Research writing.","Reports and file formatting.","Printing and copying.","Converting and uploading documents.","Word and PDF formatting."]},
+        other:{icon:"✨",title:"Other Digital Services",intro:"If the service is not listed, send it and we will tell you if we can do it.",text:"Write the required service briefly.",items:["File uploads.","Printing and copying.","Document preparation.","Inquiries and follow-up.","Available custom services."]}
+      }
+    };
+
+    const nav=document.getElementById("nav");
+    const menuBtn=document.getElementById("menuBtn");
+    const backTop=document.getElementById("backTop");
+    const langBtn=document.getElementById("langBtn");
+
+    function applyLanguage(lang){
+      currentLang=lang;
+      localStorage.setItem("facebookOfficeLang",lang);
+      document.documentElement.lang=lang;
+      document.documentElement.dir=lang==="ar"?"rtl":"ltr";
+      document.body.classList.toggle("en",lang==="en");
+      langBtn.textContent=lang==="ar"?"English":"عربي";
+
+      document.querySelectorAll("[data-i18n]").forEach(el=>{
+        const key=el.dataset.i18n;
+        if(translations[lang][key]) el.textContent=translations[lang][key];
+      });
+      document.querySelectorAll("[data-i18n-placeholder]").forEach(el=>{
+        const key=el.dataset.i18nPlaceholder;
+        if(translations[lang][key]) el.placeholder=translations[lang][key];
+      });
+      renderReviews();
+    }
+
+    langBtn.addEventListener("click",()=>applyLanguage(currentLang==="ar"?"en":"ar"));
+
+    menuBtn.addEventListener("click",()=>{
+      nav.classList.toggle("open");
+      menuBtn.textContent=nav.classList.contains("open")?"×":"☰";
+    });
+
+    document.querySelectorAll(".nav a").forEach(a=>{
+      a.addEventListener("click",()=>{
+        nav.classList.remove("open");
+        menuBtn.textContent="☰";
+      });
+    });
+
+    const revealItems=document.querySelectorAll(".reveal");
+    const observer=new IntersectionObserver(entries=>{
+      entries.forEach(entry=>{if(entry.isIntersecting) entry.target.classList.add("show")});
+    },{threshold:.12});
+    revealItems.forEach(item=>observer.observe(item));
+
+    window.addEventListener("scroll",()=>{
+      backTop.classList.toggle("show",window.scrollY>520);
+      const sections=document.querySelectorAll("main section[id]");
+      let current="home";
+      sections.forEach(sec=>{if(window.scrollY>=sec.offsetTop-150) current=sec.id});
+      document.querySelectorAll(".nav a").forEach(a=>{
+        a.classList.toggle("active",a.getAttribute("href")==="#"+current);
+      });
+    });
+
+    backTop.addEventListener("click",()=>window.scrollTo({top:0,behavior:"smooth"}));
+
+    const serviceSearch=document.getElementById("serviceSearch");
+    const serviceCards=document.querySelectorAll(".service-card");
+
+    serviceSearch.addEventListener("input",()=>{
+      const value=serviceSearch.value.trim().toLowerCase();
+      serviceCards.forEach(card=>{
+        const search=(card.dataset.search+" "+card.innerText).toLowerCase();
+        card.classList.toggle("hidden",value && !search.includes(value));
+      });
+    });
+
+    serviceCards.forEach(card=>card.addEventListener("click",()=>openService(card.dataset.service)));
+
+    const servicePage=document.getElementById("servicePage");
+    const detailIcon=document.getElementById("detailIcon");
+    const detailTitle=document.getElementById("detailTitle");
+    const detailIntro=document.getElementById("detailIntro");
+    const detailList=document.getElementById("detailList");
+    const detailText=document.getElementById("detailText");
+    const detailWhatsapp=document.getElementById("detailWhatsapp");
+
+    function openService(key){
+      const data=serviceDetails[currentLang][key];
+      if(!data) return;
+      detailIcon.textContent=data.icon;
+      detailTitle.textContent=data.title;
+      detailIntro.textContent=data.intro;
+      detailText.textContent=data.text;
+      detailList.innerHTML=data.items.map(item=>`<li>✅ ${escapeHtml(item)}</li>`).join("");
+
+      detailWhatsapp.onclick=()=>{
+        const msg=currentLang==="ar"
+          ? `السلام عليكم، محتاج خدمة: ${data.title}\nالرسالة: ${data.text}`
+          : `Hello, I need service: ${data.title}\nMessage: ${data.text}`;
+        window.open(`https://wa.me/${mainWhatsAppNumber}?text=${encodeURIComponent(msg)}`,"_blank");
+      };
+
+      servicePage.classList.add("open");
+      servicePage.setAttribute("aria-hidden","false");
+      document.body.style.overflow="hidden";
+      history.replaceState(null,"","#service-"+key);
+    }
+
+    function closeService(){
+      servicePage.classList.remove("open");
+      servicePage.setAttribute("aria-hidden","true");
+      document.body.style.overflow="";
+      if(location.hash.startsWith("#service-")) history.replaceState(null,"","#services");
+    }
+
+    document.getElementById("closeDetail").addEventListener("click",closeService);
+    document.getElementById("detailBack").addEventListener("click",closeService);
+    servicePage.addEventListener("click",e=>{if(e.target===servicePage) closeService()});
+    document.addEventListener("keydown",e=>{if(e.key==="Escape" && servicePage.classList.contains("open")) closeService()});
+
+    const contactForm=document.getElementById("contactForm");
+    const contactMsg=document.getElementById("contactMsg");
+
+    function isValidPhone(p){
+      return /^01[0125]\d{8}$/.test(p.replace(/\s/g,""));
+    }
+
+    contactForm.addEventListener("submit",e=>{
+      e.preventDefault();
+      const name=document.getElementById("name").value.trim();
+      const phone=document.getElementById("phone").value.trim();
+      const service=document.getElementById("service").value.trim();
+      const message=document.getElementById("message").value.trim();
+
+      if(!isValidPhone(phone)){
+        alert(currentLang==="ar"?"رقم الهاتف غير صحيح (مثال: 01012345678)":"Invalid phone number (e.g. 01012345678)");
+        return;
+      }
+
+      const text=currentLang==="ar"
+        ? `السلام عليكم، أنا اسمي: ${name}\nرقم الهاتف: ${phone}\nالخدمة المطلوبة: ${service}\nالرسالة: ${message}`
+        : `Hello, my name is: ${name}\nPhone number: ${phone}\nRequired service: ${service}\nMessage: ${message}`;
+
+      contactMsg.classList.add("show");
+      setTimeout(()=>contactMsg.classList.remove("show"),2300);
+      window.open(`https://wa.me/${mainWhatsAppNumber}?text=${encodeURIComponent(text)}`,"_blank");
+    });
+
+    const stars=document.querySelectorAll(".star");
+    let rating=5;
+    function paintStars(value){
+      stars.forEach(star=>star.classList.toggle("active",Number(star.dataset.value)<=value));
+    }
+    paintStars(rating);
+    stars.forEach(star=>{
+      star.addEventListener("click",()=>{
+        rating=Number(star.dataset.value);
+        paintStars(rating);
+      });
+    });
+
+    const reviewForm=document.getElementById("reviewForm");
+    const reviewMsg=document.getElementById("reviewMsg");
+    const reviewsList=document.getElementById("reviewsList");
+
+    function getReviews(){
+      try{return JSON.parse(localStorage.getItem("facebookOfficeReviews") || "[]")}
+      catch(e){return []}
+    }
+    function saveReviews(reviews){
+      try{localStorage.setItem("facebookOfficeReviews",JSON.stringify(reviews))}
+      catch(e){}
+    }
+    function renderReviews(){
+      const reviews=getReviews();
+      const t=translations[currentLang];
+      reviewsList.innerHTML="";
+      if(!reviews.length){
+        reviewsList.innerHTML=`<div class="review-item"><strong>${t.no_reviews_title}</strong><p>${t.no_reviews_text}</p></div>`;
+        return;
+      }
+      reviews.slice().reverse().forEach(r=>{
+        const div=document.createElement("div");
+        div.className="review-item";
+        div.innerHTML=`<strong>${escapeHtml(r.name)}</strong><small>${"★".repeat(r.rating)}${"☆".repeat(5-r.rating)}</small><p>${escapeHtml(r.text)}</p>`;
+        reviewsList.appendChild(div);
+      });
+    }
+
+    reviewForm.addEventListener("submit",e=>{
+      e.preventDefault();
+      const name=document.getElementById("reviewName").value.trim();
+      const phone=document.getElementById("reviewPhone").value.trim();
+      const text=document.getElementById("reviewText").value.trim();
+
+      const reviews=getReviews();
+      reviews.push({name,phone,text,rating,date:new Date().toISOString()});
+      saveReviews(reviews);
+      renderReviews();
+      reviewForm.reset();
+      rating=5;
+      paintStars(rating);
+      reviewMsg.classList.add("show");
+      setTimeout(()=>reviewMsg.classList.remove("show"),2300);
+    });
+
+    function escapeHtml(text){
+      return String(text)
+        .replaceAll("&","&amp;")
+        .replaceAll("<","&lt;")
+        .replaceAll(">","&gt;")
+        .replaceAll('"',"&quot;")
+        .replaceAll("'","&#039;");
+    }
+
+    applyLanguage(currentLang);
+  </script>
+</body>
+</html>

@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://facebook-office.vercel.app/sitemap.xml
